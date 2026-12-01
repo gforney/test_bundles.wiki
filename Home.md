@@ -4,12 +4,10 @@
 
 ### Status - Mon Nov 30 10:23:12 PM EST 2026
 
-:green_circle: **Build success!**
+:green_circle: **Build success!** spark-login
 
-- [FDS Revision: FDS-6.11.2-77-gd9bb106](https://github.com/firemodels/fds/commit/d9bb106d1d11465cf767f283f2594170a45f9f15)
-- FDS Revision date: Fri Nov 27 09:24:06 2026
-- [SMV Revision: SMV-6.11.3-16-g50fe02b](https://github.com/firemodels/smv/commit/50fe02b148b237a7bc4db2b01de46a19db3e8768)
-- Host: spark-login
+- [FDS-6.11.2-77-gd9bb106](https://github.com/firemodels/fds/commit/d9bb106d1d11465cf767f283f2594170a45f9f15)/Fri Nov 27 09:24:06 2026
+- [SMV-6.11.3-16-g50fe02b](https://github.com/firemodels/smv/commit/50fe02b148b237a7bc4db2b01de46a19db3e8768)
 
 ### Time History
 
@@ -25,7 +23,7 @@
 :green_circle: **Build success!** spark-login
 
 - [FDS-6.11.2-77-gd9bb106](https://github.com/firemodels/fds/commit/d9bb106d1d11465cf767f283f2594170a45f9f15)/Fri Nov 27 09:24:06 2026
-- [SMV Revision: SMV-6.11.3-16-g50fe02b](https://github.com/firemodels/smv/commit/50fe02b148b237a7bc4db2b01de46a19db3e8768)
+- [SMV-6.11.3-16-g50fe02b](https://github.com/firemodels/smv/commit/50fe02b148b237a7bc4db2b01de46a19db3e8768)
 
 :green_circle: **Build success!**
 
