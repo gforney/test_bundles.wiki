@@ -1,6 +1,6 @@
-# FDS Run Times for thouse5.fds
+# Run Times for thouse5.fds
 
-| Date | FDS revision | Time (s) |
+| Date | FDS version | Time (s) |
 | --- | --- | ---: |
 | Dec 04, 2026 | FDS-6.11.2-182-gb2e8886 | 223.328 |
 | Dec 03, 2026 | FDS-6.11.2-171-g619ba5e | 302.567 |
